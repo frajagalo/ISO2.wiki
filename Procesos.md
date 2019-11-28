@@ -1,1 +1,1 @@
-[Proceso de planificación de proyectos](www.google.es)
+[Proceso de planificación de proyectos](https://github.com/frajagalo/ISO2/wiki/Proceso-de-Planificación-de-Proyectos)
